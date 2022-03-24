@@ -1,0 +1,1 @@
+This app uses HTML, CSS, JavaScript and a little bit of Node.js
